@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PurchaseOrder xmlns="urn:edi:x12:850" version="004010">
+    <Header>
+        <SenderId>1234567890</SenderId>
+        <ReceiverId>0987654321</ReceiverId>
+        <PONumber>PO-2024-001</PONumber>
+        <OrderDate>2024-01-15</OrderDate>
+    </Header>
+    <Parties>
+        <Buyer>
+            <Name>ACME Corporation</Name>
+            <Identifier>ACME001</Identifier>
+        </Buyer>
+        <Seller>
+            <Name>Global Supply Co</Name>
+            <Identifier>GSCO001</Identifier>
+        </Seller>
+        <ShipTo>
+            <Name>ACME Distribution Center</Name>
+            <Address>123 Industrial Blvd</Address>
+            <City>Austin</City>
+            <State>TX</State>
+            <ZipCode>78701</ZipCode>
+            <Country>US</Country>
+        </ShipTo>
+    </Parties>
+    <LineItems>
+        <Item lineNumber="1">
+            <VendorPartNumber>WIDGET-A100</VendorPartNumber>
+            <Description>High-Performance Widget Model A</Description>
+            <Quantity unitOfMeasure="EA">100</Quantity>
+            <UnitPrice currency="USD">25.50</UnitPrice>
+            <LineTotal>2550.00</LineTotal>
+        </Item>
+        <Item lineNumber="2">
+            <VendorPartNumber>BOLT-B200</VendorPartNumber>
+            <Description>Precision Bolt Grade 8</Description>
+            <Quantity unitOfMeasure="EA">250</Quantity>
+            <UnitPrice currency="USD">12.75</UnitPrice>
+            <LineTotal>3187.50</LineTotal>
+        </Item>
+        <Item lineNumber="3">
+            <VendorPartNumber>SENSOR-C300</VendorPartNumber>
+            <Description>Industrial Temperature Sensor</Description>
+            <Quantity unitOfMeasure="EA">50</Quantity>
+            <UnitPrice currency="USD">89.99</UnitPrice>
+            <LineTotal>4499.50</LineTotal>
+        </Item>
+    </LineItems>
+    <Summary>
+        <TotalLineItems>3</TotalLineItems>
+        <TotalQuantity>400</TotalQuantity>
+        <TotalAmount currency="USD">12887.25</TotalAmount>
+    </Summary>
+</PurchaseOrder>

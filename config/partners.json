@@ -1,0 +1,78 @@
+{
+  "partners": [
+    {
+      "name": "ACME Corporation",
+      "id": "1234567890",
+      "qualifier": "01",
+      "supported_messages": ["850", "855", "810", "856"],
+      "protocol": "AS2",
+      "contact": {
+        "name": "John Smith",
+        "email": "john@acme.com",
+        "phone": "+1-555-0100"
+      },
+      "address": {
+        "street": "123 Main Street",
+        "city": "New York",
+        "state": "NY",
+        "zip": "10001",
+        "country": "USA"
+      }
+    },
+    {
+      "name": "Widget Suppliers Inc",
+      "id": "0987654321",
+      "qualifier": "01",
+      "supported_messages": ["850", "855", "810", "856"],
+      "protocol": "SFTP",
+      "contact": {
+        "name": "Jane Doe",
+        "email": "jane@widgets.com",
+        "phone": "+1-555-0101"
+      },
+      "address": {
+        "street": "456 Oak Avenue",
+        "city": "Los Angeles",
+        "state": "CA",
+        "zip": "90001",
+        "country": "USA"
+      }
+    },
+    {
+      "name": "Global Logistics Ltd",
+      "id": "1111111111",
+      "qualifier": "01",
+      "supported_messages": ["856"],
+      "protocol": "AS2",
+      "contact": {
+        "name": "Michael Johnson",
+        "email": "m.johnson@globallogistics.com",
+        "phone": "+44-20-7946-0958"
+      },
+      "address": {
+        "street": "789 Queen Street",
+        "city": "London",
+        "zip": "SW1A 1AA",
+        "country": "United Kingdom"
+      }
+    },
+    {
+      "name": "International Trade Partners",
+      "id": "9999999999",
+      "qualifier": "01",
+      "supported_messages": ["850", "855", "810", "856"],
+      "protocol": "SFTP",
+      "contact": {
+        "name": "Maria Garcia",
+        "email": "m.garcia@intltrade.com",
+        "phone": "+34-91-123-4567"
+      },
+      "address": {
+        "street": "999 Paseo de la Castellana",
+        "city": "Madrid",
+        "zip": "28046",
+        "country": "Spain"
+      }
+    }
+  ]
+}
