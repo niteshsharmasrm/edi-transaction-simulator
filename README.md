@@ -538,19 +538,19 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📝 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed.
 
 ## 👨‍💻 About the Author
 
 **Nitesh Sharma**  
-Senior Integration Architect | EDI & B2B Specialist
+Senior Integration Architect | API, EDI & B2B Specialist
 
 - GitHub: [@niteshsharmasrm](https://github.com/niteshsharmasrm)
 - LinkedIn: [Nitesh Sharma](https://linkedin.com/in/niteshsharma90)
 - Email: [Contact via GitHub](https://github.com/niteshsharmasrm)
 
 ### Experience
-- 10+ years in B2B integration and EDI implementation
+- 13+ years in B2B integration and EDI implementation
 - Expertise in ANSI X12, UN/EDIFACT, AS2, and modern API-based integrations
 - Led transformations for Fortune 500 companies in retail, manufacturing, and logistics
 - Deep knowledge of supply chain processes and trading partner networks
